@@ -1,362 +1,328 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alvaro May | Software Developer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alvaro May · Desenvolvedor full-stack</title>
+  <meta name="description" content="Alvaro May, desenvolvedor full-stack de Porto Velho (RO) e co&#8209;founder da Solidarizar. Plataformas web, apps iOS e Android, pagamentos e dashboards de dados.">
+  <meta name="theme-color" content="#0a0b0d">
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alvaro May · Desenvolvedor full-stack">
+  <meta property="og:description" content="Plataformas web, apps iOS e Android, pagamentos e dashboards de dados. Co-founder da Solidarizar.">
+  <meta property="og:url" content="https://alvaromayfilho.github.io/">
+  <meta property="og:locale" content="pt_BR">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=League+Spartan:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b0d'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23c8f169'%3EaM%3C/text%3E%3C/svg%3E">
 
-    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <link rel="stylesheet" href="style.css">
-
-    </head>
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
 
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#">&lt;AM /&gt;</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="#about">Sobre</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#techs">Stack</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projetos</a></li>
-                    <li class="nav-item"><a class="nav-link btn-contact" href="#contact">Contato</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-    <section class="hero d-flex align-items-center position-relative overflow-hidden" id="about">
-        <div class="background-blob blob-1"></div>
-        <div class="background-blob blob-2"></div>
+  <header class="nav" id="topo">
+    <div class="wrap nav-inner">
+      <a href="#topo" class="brand" aria-label="Alvaro May, início">
+        <span class="brand-mark">aM</span>
+        <span class="brand-name">Alvaro May</span>
+      </a>
+      <nav class="nav-links" aria-label="Seções">
+        <a href="#projetos">Projetos</a>
+        <a href="#servicos">O que faço</a>
+        <a href="#stack">Stack</a>
+        <a href="#contato" class="nav-cta">Contato</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-        <div class="container position-relative z-2">
-            <div class="row align-items-center">
+  <main id="conteudo">
 
-                <div class="col-lg-6 mb-5 mb-lg-0 text-center text-lg-start">
-                    <p class="greeting d-inline-block typing-effect">Hello, World. Eu sou o Alvaro 👋</p>
-                    <h1 class="hero-title">Co-founder & <br> <span class="text-highlight">Software Developer.</span></h1>
-                    <p class="subtitle lead">Especialista em transformar ideias complexas em soluções Web, Mobile e Automação de alto desempenho.</p>
-                    <div class="buttons mt-4 animate-up d-flex justify-content-center justify-content-lg-start gap-3">
-                        <a href="#projects" class="btn btn-primary-custom shadow-lg">Ver Projetos <i class="fas fa-arrow-down ms-2 smaller-icon"></i></a>
-                        <a href="https://github.com/AlvaroMayFilho" target="_blank" class="btn btn-outline-custom">GitHub <i class="fab fa-github ms-2"></i></a>
-                    </div>
-                </div>
-
-                <div class="col-lg-6 d-none d-lg-block animate-in-right">
-                    <div class="terminal-window shadow-lg">
-                        <div class="terminal-header">
-                            <div class="terminal-button red"></div>
-                            <div class="terminal-button yellow"></div>
-                            <div class="terminal-button green"></div>
-                            <span class="terminal-title">alvaro@developer:~/portfolio</span>
-                        </div>
-                        <div class="terminal-body text-start">
-                            <p class="code-line"><span class="prompt">$</span> <span class="command">npm install</span> incredible-skills</p>
-                            <p class="code-line comment"># Adicionando stacks modernas...</p>
-                            <p class="code-line success">[✓] Python & Django Core Ready</p>
-                            <p class="code-line success">[✓] Kotlin Mobile Native Loaded</p>
-                            <p class="code-line success">[✓] Automation Bots Initiated</p>
-                            <p class="code-line mt-3"><span class="prompt">$</span> <span class="command">run</span> deploy-solution.sh</p>
-                            <p class="code-line typing-code">Initializing awesome project...<span class="cursor">|</span></p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="status reveal"><span class="dot"></span> Disponível para novos projetos</p>
+        <h1 class="hero-title reveal">
+          Tiro ideias do papel<br>
+          e entrego <em>produtos completos</em>.
+        </h1>
+        <p class="hero-sub reveal">
+          Sou o Alvaro, desenvolvedor full-stack em Porto Velho (RO) e co&#8209;founder da
+          <strong>Solidarizar</strong>. Do backend ao app no celular, passando por
+          pagamentos e dashboards de dados: cuido da solução inteira.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#projetos" class="btn btn-primary">Ver projetos
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+          <a href="#contato" class="btn btn-ghost">Vamos conversar</a>
         </div>
 
-        <div class="scroll-indicator text-center d-none d-md-block">
-             <a href="#techs"><span></span>Scroll</a>
-        </div>
+        <dl class="hero-facts reveal">
+          <div><dt>Em produção</dt><dd>solidarizar.com.br<br>scgenus.com.br</dd></div>
+          <div><dt>Plataformas</dt><dd>Web · iOS · Android</dd></div>
+          <div><dt>Especialidades</dt><dd>Pagamentos · Dados · Automação</dd></div>
+        </dl>
+      </div>
     </section>
 
-    <section id="techs" class="section-padding">
-        <div class="container">
-            <h2 class="section-title">Minha <span class="text-highlight">Stack</span></h2>
+    <!-- PROJETOS -->
+    <section class="section" id="projetos">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">01 · Projetos</p>
+          <h2>Trabalho <em>selecionado</em></h2>
+          <p class="section-lead">Sistemas reais, usados por pessoas reais. Parte do código é privada por ser de clientes; os detalhes eu mostro numa conversa.</p>
+        </header>
 
-            <div class="row justify-content-center">
-
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="stack-card">
-                        <h3>Backend & Core</h3>
-                        <div class="stack-icons">
-                            <i class="devicon-python-plain colored" title="Python"></i>
-                            <i class="devicon-ruby-plain colored" title="Ruby"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="stack-card">
-                        <h3>Web Development</h3>
-                        <div class="stack-icons">
-                            <i class="devicon-javascript-plain colored" title="Javascript"></i>
-                            <i class="devicon-django-plain colored" title="Django"></i>
-                            <i class="devicon-flask-original colored" title="Flask"></i>
-                            <i class="devicon-html5-plain colored" title="HTML5"></i>
-                            <i class="devicon-css3-plain colored" title="CSS3"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="stack-card">
-                        <h3>Mobile Development</h3>
-                        <div class="stack-icons">
-                            <i class="devicon-kotlin-plain colored" title="Kotlin"></i>
-                            <i class="devicon-android-plain colored" title="Android"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="stack-card">
-                        <h3>Automação & IA</h3>
-                        <div class="stack-icons">
-                            <i class="devicon-selenium-original colored" title="Selenium"></i>
-                            <i class="devicon-pandas-plain" style="font-size: 3.5rem;" title="Pandas"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="stack-card">
-                        <h3>Infra & Tools</h3>
-                        <div class="stack-icons">
-                            <i class="devicon-docker-plain colored" title="Docker"></i>
-                            <i class="devicon-git-plain colored" title="Git"></i>
-                        </div>
-                    </div>
-                </div>
-
+        <!-- Destaque 1: Solidarizar -->
+        <article class="feature reveal">
+          <div class="feature-text">
+            <div class="feature-meta">
+              <span class="tag tag-live"><span class="dot"></span> No ar</span>
+              <span class="tag">Co-founder</span>
             </div>
+            <h3>Solidarizar</h3>
+            <p>
+              Plataforma de doações para ONGs. Construí o ecossistema inteiro: site institucional,
+              portal administrativo com saldos, doações e recibos em PDF automáticos, e apps nativos
+              para iOS e Android com doação via Pix.
+            </p>
+            <ul class="chips">
+              <li>Flask</li><li>Firestore</li><li>SwiftUI</li><li>Kotlin · Compose</li><li>Docker</li>
+            </ul>
+            <div class="links">
+              <a href="https://www.solidarizar.com.br/" target="_blank" rel="noopener" class="link-arrow">Visitar site</a>
+              <a href="https://portal.solidarizar.com.br/login" target="_blank" rel="noopener" class="link-arrow">Portal</a>
+              <a href="https://github.com/AlvaroMayFilho/solidarizar-site" target="_blank" rel="noopener" class="link-arrow">Código</a>
+            </div>
+          </div>
+          <div class="feature-visual visual-solidarizar" aria-hidden="true">
+            <div class="mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i><span>portal.solidarizar.com.br</span></div>
+              <div class="mock-body">
+                <div class="mock-kpis">
+                  <div><small>Doações</small><i class="skel"></i></div>
+                  <div><small>Recibos em PDF</small><i class="skel"></i></div>
+                </div>
+                <div class="mock-bars">
+                  <span style="--h:40%"></span><span style="--h:62%"></span><span style="--h:48%"></span>
+                  <span style="--h:75%"></span><span style="--h:58%"></span><span style="--h:88%"></span><span style="--h:70%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="mock-phone">
+              <div class="phone-notch"></div>
+              <small>Doar para</small>
+              <b>Casa de Apoio</b>
+              <div class="phone-amount">R$ 50</div>
+              <div class="phone-btn">Doar com Pix</div>
+            </div>
+            <p class="mock-note">Ilustração</p>
+          </div>
+        </article>
+
+        <!-- Destaque 2: Sport Club Genus -->
+        <article class="feature feature-reverse reveal">
+          <div class="feature-text">
+            <div class="feature-meta">
+              <span class="tag tag-live"><span class="dot"></span> No ar</span>
+              <span class="tag">2026</span>
+            </div>
+            <h3>Sport Club Genus</h3>
+            <p>
+              Plataforma de sócio-torcedor do clube, de ponta a ponta: adesão, área do sócio com
+              carteirinha digital, pagamentos reais via Pix e cartão, sorteio para sócios e um
+              painel administrativo para a diretoria.
+            </p>
+            <ul class="chips">
+              <li>Flask</li><li>Firestore</li><li>Asaas (Pix e cartão)</li><li>Webhooks</li><li>Tailwind</li>
+            </ul>
+            <div class="links">
+              <a href="https://scgenus.com.br" target="_blank" rel="noopener" class="link-arrow">Visitar site</a>
+            </div>
+          </div>
+          <div class="feature-visual visual-genus" aria-hidden="true">
+            <div class="member-card">
+              <div class="mc-top"><span>SPORT CLUB GENUS</span><span class="mc-tier">Diamante</span></div>
+              <div class="mc-chip"></div>
+              <div class="mc-bottom">
+                <div><small>Sócio-torcedor</small><b>Nº 000127</b></div>
+                <div class="mc-qr"></div>
+              </div>
+            </div>
+            <div class="pay-toast">
+              <span class="pt-icon">✓</span>
+              <div><b>Pagamento confirmado</b><small>Pix · webhook recebido</small></div>
+            </div>
+            <p class="mock-note">Ilustração</p>
+          </div>
+        </article>
+
+        <!-- Grade de projetos -->
+        <div class="grid">
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+            </div>
+            <h3>Dashboards na área da saúde</h3>
+            <p>Painéis de indicadores para diretoria, enfermagem, farmácia e guias de uma rede hospitalar, lendo direto do Oracle.</p>
+            <ul class="chips chips-sm"><li>Plotly Dash</li><li>Pandas</li><li>Oracle</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg>
+            </div>
+            <h3>Supply Chain Analytics</h3>
+            <p>Análise de estoque e suprimentos para apoiar compras e reduzir rupturas, com visualizações interativas.</p>
+            <ul class="chips chips-sm"><li>Streamlit</li><li>Plotly</li><li>Oracle</li></ul>
+            <a href="https://github.com/AlvaroMayFilho/supply-chain-analytics-mv" target="_blank" rel="noopener" class="link-arrow">Repositório</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3 3 0 010 6M18 14c2 .7 3 2.6 3 6"/></svg>
+            </div>
+            <h3>Portal RH</h3>
+            <p>Pesquisa de clima organizacional anônima, com relatórios automáticos para a gestão de pessoas.</p>
+            <ul class="chips chips-sm"><li>Flask</li><li>MySQL</li><li>Pandas</li></ul>
+            <a href="https://github.com/AlvaroMayFilho/portal-rh" target="_blank" rel="noopener" class="link-arrow">Repositório</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>
+            </div>
+            <h3>Intranet corporativa</h3>
+            <p>Sistema interno para centralizar informações, comunicação e rotinas de gestão de uma empresa da área da saúde.</p>
+            <ul class="chips chips-sm"><li>Angular</li><li>TypeScript</li></ul>
+            <a href="https://github.com/AlvaroMayFilho/Intranet---samar" target="_blank" rel="noopener" class="link-arrow">Repositório</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            </div>
+            <h3>ItaMobi <span class="tag tag-soon">Em construção</span></h3>
+            <p>App de mobilidade urbana (moto táxi) com geolocalização e cálculo de corridas em tempo real.</p>
+            <ul class="chips chips-sm"><li>Mobile</li><li>Maps API</li><li>Tempo real</li></ul>
+            <span class="muted-note">Código restrito por contrato</span>
+          </article>
+
+          <article class="card card-cta reveal">
+            <h3>Seu projeto aqui?</h3>
+            <p>Sites, sistemas internos, apps e dashboards. Me conta a ideia que eu te digo como tirar do papel.</p>
+            <a href="#contato" class="btn btn-primary btn-sm">Falar comigo</a>
+          </article>
         </div>
+      </div>
     </section>
 
-    <section id="projects" class="section-padding">
-        <div class="container">
-            <h2 class="section-title">Projetos <span class="text-highlight">Selecionados</span></h2>
-            <div class="row">
-
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="project-card featured-project">
-                        <div class="d-flex justify-content-between align-items-start">
-                            <div class="icon-box">
-                                <i class="fas fa-heart-pulse"></i>
-                            </div>
-                            <span class="badge bg-success animate-pulse">
-                                <i class="fas fa-circle" style="font-size: 0.5rem; vertical-align: middle;"></i> Online
-                            </span>
-                        </div>
-
-                        <h3>Solidarizar <span style="font-size: 0.6em; color: var(--highlight); vertical-align: middle;">(Oficial)</span></h3>
-                        <p>A plataforma completa de gestão de doações. Landing page oficial e ecossistema integrado em produção.</p>
-
-                        <div class="tech-tags">
-                            <span>Produção</span>
-                            <span>Fullstack</span>
-                            <span>Web</span>
-                        </div>
-
-                        <div class="d-grid gap-2 mt-3">
-                            <a href="https://www.solidarizar.com.br/" target="_blank" class="btn btn-highlight-glow">
-                                Visitar Site <i class="fas fa-external-link-alt ms-1"></i>
-                            </a>
-                            <a href="https://github.com/AlvaroMayFilho/solidarizar-site" target="_blank" class="btn-link text-center">
-                                Ver código <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="project-card">
-                        <div class="icon-box" style="color: #7F52FF;">
-                            <i class="fas fa-mobile-screen"></i>
-                        </div>
-                        <h3>App Solidarizar</h3>
-                        <p>Aplicação móvel nativa integrada ao ecossistema Solidarizar, focada na experiência do usuário final.</p>
-                        <div class="tech-tags">
-                            <span>Kotlin</span>
-                            <span>Android</span>
-                            <span>API Rest</span>
-                        </div>
-                        <a href="https://github.com/AlvaroMayFilho/OngSplitApp" target="_blank" class="btn-link">Ver repositório <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="project-card featured-project">
-                        
-                        <div class="d-flex justify-content-between align-items-start">
-                            <div class="icon-box" style="color: #28a745;">
-                                <i class="fas fa-server"></i>
-                            </div>
-                            <span class="badge bg-success animate-pulse">
-                                <i class="fas fa-circle" style="font-size: 0.5rem; vertical-align: middle;"></i> Online
-                            </span>
-                        </div>
-
-                        <h3>Portal Solidarizar</h3>
-                        <p>O Backend robusto e painel administrativo que alimenta todo o ecossistema (Antigo OngSplit).</p>
-                        <div class="tech-tags">
-                            <span>Django</span>
-                            <span>Python</span>
-                            <span>Core</span>
-                        </div>
-                        
-                        <div class="d-grid gap-2 mt-3">
-                            <a href="https://portal.solidarizar.com.br/login" target="_blank" class="btn btn-highlight-glow">
-                                Visitar Site <i class="fas fa-external-link-alt ms-1"></i>
-                            </a>
-                            <a href="https://github.com/AlvaroMayFilho/ongsplit" target="_blank" class="btn-link text-center">
-                                Ver repositório <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="project-card">
-                        <div class="icon-box" style="color: #ffc107;">
-                            <i class="fas fa-network-wired"></i>
-                        </div>
-                        <h3>Intranet Rede Samar</h3>
-                        <p>Sistema interno para centralização de informações, comunicação e gestão corporativa da Rede Samar.</p>
-                        <div class="tech-tags">
-                            <span>Intranet</span>
-                            <span>Gestão</span>
-                            <span>Web</span>
-                        </div>
-                        <a href="https://github.com/AlvaroMayFilho/Intranet---samar" target="_blank" class="btn-link">Ver repositório <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="project-card">
-                        <div class="icon-box" style="color: #e83e8c;">
-                            <i class="fas fa-users-gear"></i>
-                        </div>
-                        <h3>Portal RH</h3>
-                        <p>Dashboard administrativo focado em Recursos Humanos, automação de processos e gestão de colaboradores.</p>
-                        <div class="tech-tags">
-                            <span>Dashboard</span>
-                            <span>Automação</span>
-                            <span>RH</span>
-                        </div>
-                        <a href="https://github.com/AlvaroMayFilho/portal-rh" target="_blank" class="btn-link">Ver repositório <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="project-card" style="border: 1px solid rgba(255, 255, 255, 0.1);">
-                        <div class="d-flex justify-content-between align-items-start">
-                            <div class="icon-box" style="color: #fd7e14;">
-                                <i class="fas fa-motorcycle"></i>
-                            </div>
-                            <span class="badge bg-warning text-dark" style="font-size: 0.7rem;">Em Construção</span>
-                        </div>
-                        <h3>ItaMobi</h3>
-                        <p>Aplicativo de mobilidade urbana (Moto Táxi) com geolocalização e cálculo de corridas em tempo real.</p>
-                        <div class="tech-tags">
-                            <span>Maps API</span>
-                            <span>Real-time</span>
-                            <span>Mobile</span>
-                        </div>
-                        <a href="#" class="btn-link text-muted" style="cursor: not-allowed; text-decoration: none;">
-                            <i class="fas fa-lock"></i> Acesso Restrito (Contratual)
-                        </a>
-                    </div>
-                </div>
-
-            </div>
+    <!-- SERVIÇOS -->
+    <section class="section section-alt" id="servicos">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">02 · O que faço</p>
+          <h2>Da ideia ao <em>produto no ar</em></h2>
+        </header>
+        <div class="services">
+          <div class="service reveal">
+            <span class="service-n">/01</span>
+            <h3>Plataformas web</h3>
+            <p>Sistemas com login, painéis administrativos, área do cliente e integrações. Seguros e prontos para crescer.</p>
+          </div>
+          <div class="service reveal">
+            <span class="service-n">/02</span>
+            <h3>Apps iOS e Android</h3>
+            <p>Apps nativos em SwiftUI e Jetpack Compose, conectados ao mesmo backend da plataforma web.</p>
+          </div>
+          <div class="service reveal">
+            <span class="service-n">/03</span>
+            <h3>Pagamentos</h3>
+            <p>Pix, cartão e assinaturas recorrentes com confirmação automática por webhook.</p>
+          </div>
+          <div class="service reveal">
+            <span class="service-n">/04</span>
+            <h3>Dados e automação</h3>
+            <p>Dashboards de indicadores, análises e robôs que tiram trabalho repetitivo das pessoas.</p>
+          </div>
         </div>
+      </div>
     </section>
 
-    <section id="contact" class="section-padding">
-        <div class="container">
-            <div class="contact-wrapper">
-
-                <div class="text-center mb-5">
-                    <p class="greeting">What's Next?</p>
-                    <h2 class="section-title">Vamos Construir <br>Algo <span class="text-highlight">Incrível?</span></h2>
-                    <p class="subtitle mx-auto">
-                        Estou disponível para novos projetos e parcerias. Se você tem uma ideia
-                        ou precisa de uma solução robusta, minha caixa de entrada está aberta.
-                    </p>
-                </div>
-
-                <div class="contact-card shadow-lg animate-up">
-                    <div class="row align-items-center">
-                        <div class="col-md-6 mb-4 mb-md-0">
-                            <h4><i class="fas fa-envelope me-2 text-highlight"></i> Email</h4>
-                            <p class="email-text" id="emailToCopy">dev.alvaromay@gmail.com</p>
-                        </div>
-                        <div class="col-md-6 text-md-end">
-                            <button class="btn btn-primary-custom" onclick="copyEmail()">
-                                <i class="fas fa-copy"></i> Copiar Email
-                            </button>
-                            <a href="mailto:dev.alvaromay@gmail.com" class="btn btn-outline-custom">
-                                <i class="fas fa-paper-plane"></i> Enviar
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="social-links text-center mt-5">
-                    <a href="https://github.com/AlvaroMayFilho" target="_blank" class="social-btn github" title="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/alvaromayfilho/" target="_blank" class="social-btn linkedin" title="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://wa.me/5569993211579" target="_blank" class="social-btn whatsapp" title="WhatsApp">
-                        <i class="fab fa-whatsapp"></i>
-                    </a>
-                </div>
-
-            </div>
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">03 · Stack</p>
+          <h2>Ferramentas do <em>dia a dia</em></h2>
+        </header>
+        <div class="stack">
+          <div class="stack-row reveal">
+            <h3>Linguagens</h3>
+            <ul class="chips"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>Swift</li><li>Kotlin</li><li>SQL</li></ul>
+          </div>
+          <div class="stack-row reveal">
+            <h3>Web</h3>
+            <ul class="chips"><li>Flask</li><li>Django</li><li>Angular</li><li>Tailwind</li><li>HTML e CSS</li></ul>
+          </div>
+          <div class="stack-row reveal">
+            <h3>Mobile</h3>
+            <ul class="chips"><li>SwiftUI</li><li>Jetpack Compose</li><li>Retrofit</li></ul>
+          </div>
+          <div class="stack-row reveal">
+            <h3>Dados</h3>
+            <ul class="chips"><li>Pandas</li><li>Plotly Dash</li><li>Streamlit</li><li>Oracle</li><li>MySQL</li><li>Firestore</li></ul>
+          </div>
+          <div class="stack-row reveal">
+            <h3>Infra</h3>
+            <ul class="chips"><li>Docker</li><li>Firebase</li><li>Railway</li><li>Cloudflare</li><li>Git</li></ul>
+          </div>
         </div>
+      </div>
     </section>
 
-    <footer>
-        <div class="container text-center">
-            <p>&copy; 2025 Alvaro May. Code & Design.</p>
+    <!-- CONTATO -->
+    <section class="section contact" id="contato">
+      <div class="wrap">
+        <div class="contact-box reveal">
+          <p class="eyebrow">04 · Contato</p>
+          <h2>Vamos construir<br><em>algo juntos?</em></h2>
+          <p class="section-lead">Estou aberto a novos projetos e parcerias. Respondo rápido.</p>
+
+          <div class="email-row">
+            <a href="mailto:dev.alvaromay@gmail.com" class="email" id="email">dev.alvaromay@gmail.com</a>
+            <button class="copy" type="button" data-copy="dev.alvaromay@gmail.com">Copiar</button>
+          </div>
+
+          <ul class="socials">
+            <li><a href="https://www.linkedin.com/in/alvaromayfilho/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/AlvaroMayFilho" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://instagram.com/alvaromay.dev" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://wa.me/5569993211579" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="ano">2026</span> Alvaro May</span>
+      <span>Porto Velho, RO</span>
+    </div>
+  </footer>
 
-    <script>
-        function copyEmail() {
-            const emailText = document.getElementById("emailToCopy").innerText;
-            navigator.clipboard.writeText(emailText).then(() => {
-                const btn = document.querySelector("button[onclick='copyEmail()']");
-                const originalText = btn.innerHTML;
-
-                btn.innerHTML = '<i class="fas fa-check"></i> Copiado!';
-                btn.style.backgroundColor = "#238636";
-                btn.style.borderColor = "#238636";
-
-                setTimeout(() => {
-                    btn.innerHTML = originalText;
-                    btn.style.backgroundColor = "";
-                    btn.style.borderColor = "";
-                }, 2000);
-            });
-        }
-    </script>
+  <script src="script.js" defer></script>
 </body>
 </html>
